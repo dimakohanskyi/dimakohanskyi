@@ -44,7 +44,7 @@ LOG = [  # (type, message, repo)
 ]
 CARDS = {
     "hyperflow": dict(
-        url="hyperflow.finance", status="current",
+        url="hyperflowlabs.com", status="current",
         desc=["Backend engineer on a blockchain product:", "services, data pipelines and APIs."],
         stats=[("735", "commits"), ("21", "repos"), ("Go · Python", "main languages")],
         foot="ClickHouse · Postgres · gRPC · Docker · Prometheus"),
