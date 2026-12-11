@@ -19,10 +19,6 @@
 <a href="https://github.com/dimakohanskyi/herdr-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-herdr-mods-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-herdr-mods-light.svg" /><img src="./assets/card-herdr-mods-dark.svg" alt="herdr mods: Slack, Jira, notes, files and OpenSpec screens for the Herdr desktop app" width="49%" /></picture></a>
 </div>
 
-<div align="center">
-<img src="https://ghchart.rshah.org/2dd4bf/dimakohanskyi" alt="Contribution activity graph" width="100%" />
-</div>
-
 ---
 
 ### `find me`
