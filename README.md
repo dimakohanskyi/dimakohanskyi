@@ -20,7 +20,7 @@
 </div>
 
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dimakohanskyi&bg_color=0d1117&color=e6edf3&line=2dd4bf&point=a5d6ff&area=true&area_color=2dd4bf&hide_border=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dimakohanskyi&bg_color=ffffff&color=1f2328&line=0f766e&point=0550ae&area=true&area_color=0f766e&hide_border=true" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=dimakohanskyi&bg_color=0d1117&color=e6edf3&line=2dd4bf&point=a5d6ff&area=true&area_color=2dd4bf&hide_border=true" alt="Contribution activity graph" width="100%" /></picture>
+<img src="https://ghchart.rshah.org/2dd4bf/dimakohanskyi" alt="Contribution activity graph" width="100%" />
 </div>
 
 ---
